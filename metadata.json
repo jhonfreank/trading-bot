@@ -1,0 +1,5 @@
+{
+  "name": "Quotex AI OTC Predictor",
+  "description": "A high-performance AI-driven signal dashboard specifically designed for Quotex OTC assets, providing 1-minute and 5-minute market predictions with confidence metrics.",
+  "requestFramePermissions": []
+}
